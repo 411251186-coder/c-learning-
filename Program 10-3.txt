@@ -1,0 +1,40 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    // START FARE
+
+    // Deklarasi variabel
+    int Age;
+    double Price;
+
+    // Get Age
+    cout << "Masukkan usia Anda: ";
+    cin >> Age;
+
+    // Logika penentuan harga (If Age < 16)
+    if (Age < 16) {
+        // Y (Ya) / True: Let Price = $7
+        Price = 7.0;
+    } 
+    // Logika penentuan harga (If Age >= 16) - Lanjut ke If Age > 65
+    else {
+        // N (Tidak) / False: Cek kondisi kedua (If Age > 65)
+        if (Age > 65) {
+            // Y (Ya) / True: Let Price = $5
+            Price = 5.0;
+        } 
+        // Logika penentuan harga (If Age <= 65)
+        else {
+            // N (Tidak) / False: Let Price = $10
+            Price = 10.0;
+        }
+    }
+
+    // Give Price
+    cout << "Harga tarif yang harus dibayar adalah: $" << Price << endl;
+
+    // Finish FARE
+    return 0;
+}
